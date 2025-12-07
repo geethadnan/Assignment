@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background: #e44747;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.navElements {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    gap: 80px;
+    list-style: none;
+    font-weight: 600;
+}
+
+.menu {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    background: linear-gradient(to right, #f3cc92, #f76b56);
+    padding-left: 40px;
+}
+
+.hero-text {
+    width: 50%;
+    padding: 60px 30px;
+}
+
+.hero-text h1 {
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    padding-top: 50px;
+}
+
+.hero-text p {
+    margin: 15px 0;
+    line-height: 1.5;
+    width: 90%;
+    font-weight: 300;
+    font-size: 15px;
+    padding-bottom: 50px;
+}
+
+.hero-text button {
+    background: #e44747;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    width: 200px;
+}
+
+.hero-img img {
+    width: 100vh;
+    height: 100vh;
+    display: block;
+}
+
+.gap {
+    height: 25px;
+    background: #000;
+}
+
+.gallery-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #f3cc92, #f76b56);
+    padding: 40px;
+    gap: 40px;
+}
+
+.gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.left-column img {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.right-column img {
+    width: 220px;
+    height: 335px;
+    object-fit: cover;
+}
+
+.text-card {
+    background: #e44747;
+    padding: 30px;
+    width: 370px;
+    height: 200px;
+    color: black;
+    border-radius: 3px;
+}
+
+.text-card p {
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.text-card h2 {
+    margin-top: 10px;
+    letter-spacing: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 27px;
+}
+
+.text-card a {
+    margin-top: 15px;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.text-card span {
+    font-size: 22px;
+    font-weight: 900;
+}
